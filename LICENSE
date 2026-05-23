@@ -1,0 +1,75 @@
+VulnScan Pro - Proprietary License Agreement
+
+Copyright © 2026 Ali Badran (alibadran275-dev). All rights reserved.
+
+IMPORTANT: READ THIS LICENSE CAREFULLY BEFORE USING THIS SOFTWARE
+
+This software, VulnScan Pro, including all source code, documentation, and associated materials ("Software"), is proprietary and confidential.
+
+1. GRANT OF LICENSE
+   - You are granted a non-exclusive, non-transferable license to use this Software only in accordance with the terms of this License.
+   - This license is personal to you and may not be shared, transferred, or assigned to any third party.
+
+2. RESTRICTIONS
+   You may NOT:
+   - Copy, modify, adapt, translate, or create derivative works of the Software
+   - Reverse engineer, decompile, disassemble, or attempt to discover the source code
+   - Distribute, sublicense, rent, lease, or lend the Software
+   - Remove or alter any proprietary notices, labels, or marks on the Software
+   - Use the Software for any commercial purpose without explicit written permission
+   - Use the Software to develop competing products or services
+   - Share the Software with any third party
+
+3. INTELLECTUAL PROPERTY
+   - All intellectual property rights in the Software are owned by Ali Badran
+   - The Software contains patented technology and trade secrets
+   - Patents: Behavioral Vulnerability Prediction Engine, Contextual Threat Analysis System, 
+     Intelligent Vulnerability Classification, Automated Report Generation System
+
+4. PERMITTED USE
+   - Personal, non-commercial use only
+   - Security testing on systems you own or have explicit written permission to test
+   - Educational purposes only
+
+5. PROHIBITED USE
+   - Testing systems without authorization (illegal under most jurisdictions)
+   - Commercial use without a commercial license
+   - Resale or redistribution of the Software
+   - Use in violation of any applicable laws or regulations
+
+6. DISCLAIMER OF WARRANTIES
+   THE SOFTWARE IS PROVIDED "AS IS" WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, 
+   INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR 
+   PURPOSE, AND NONINFRINGEMENT.
+
+7. LIMITATION OF LIABILITY
+   IN NO EVENT SHALL ALI BADRAN BE LIABLE FOR ANY INDIRECT, INCIDENTAL, SPECIAL, CONSEQUENTIAL, 
+   OR PUNITIVE DAMAGES, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGES.
+
+8. TERMINATION
+   This license is effective until terminated. Your rights under this license will terminate 
+   automatically without notice if you fail to comply with any term(s) of this License.
+
+9. GOVERNING LAW
+   This License shall be governed by and construed in accordance with the laws of the 
+   jurisdiction where the Software is used.
+
+10. COMMERCIAL LICENSING
+    For commercial use, enterprise deployments, or custom licensing arrangements, 
+    please contact: support@vulnscan-pro.com
+
+11. LEGAL NOTICE
+    Unauthorized access to computer systems is illegal. VulnScan Pro is designed for 
+    authorized security testing only. Users are responsible for ensuring they have 
+    proper authorization before using this tool.
+
+ACCEPTANCE
+By using this Software, you agree to be bound by the terms and conditions of this License. 
+If you do not agree to these terms, do not use the Software.
+
+For questions or licensing inquiries, contact: support@vulnscan-pro.com
+
+---
+
+VulnScan Pro™ is a trademark of Ali Badran.
+© 2026 Ali Badran. All rights reserved.
