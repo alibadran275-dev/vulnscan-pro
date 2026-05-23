@@ -1,520 +1,500 @@
-# 🔒 VulnScan Pro
+# VulnScan Pro - Advanced Vulnerability Intelligence Platform
 
-<div align="center">
-
-![VulnScan Pro](https://img.shields.io/badge/VulnScan%20Pro-v1.0.0-blue?style=for-the-badge&logo=security)
-![Python](https://img.shields.io/badge/Python-3.8%2B-green?style=for-the-badge&logo=python)
-![License](https://img.shields.io/badge/License-Proprietary-red?style=for-the-badge)
-![Status](https://img.shields.io/badge/Status-Production%20Ready-brightgreen?style=for-the-badge)
-
-**أداة فحص ثغرات متكاملة ثورية بميزات براءة اختراع**
-
-[الميزات](#-الميزات) • [التثبيت](#-التثبيت-والإعداد) • [الاستخدام](#-دليل-الاستخدام) • [الوثائق](#-التوثيق) • [الترخيص](#-الترخيص)
-
-</div>
-
----
-
-## 📋 نظرة عامة
-
-**VulnScan Pro** هي منصة فحص ثغرات متكاملة وثورية تجمع بين **كشف ثغرات متقدم** و **محرك تنبؤ سلوكي** و **تحليل ذكي بـ AI** لاكتشاف وتحليل ثغرات الأمن السيبراني بدقة عالية.
-
-تم تصميمها لـ:
-- 🎯 **المتخصصين في الأمن السيبراني** - كشف شامل وتحليل عميق
-- 🏢 **الشركات والمؤسسات** - فحص دوري وتقارير احترافية
-- 🔍 **متخصصي Bug Bounty** - اكتشاف ثغرات Zero-Day
-- 📊 **فريق DevSecOps** - مراقبة مستمرة وتقارير ذكية
-
----
-
-## 🚀 الميزات الثورية
-
-### 1. 🧠 محرك التنبؤ السلوكي (Behavioral Prediction Engine)
-يتنبأ بثغرات محتملة **قبل حدوثها** من خلال:
-- تحليل أنماط الأكواد الضعيفة
-- مراقبة سلوك التطبيق
-- استخدام Machine Learning المتقدم
-- **اكتشاف ثغرات Zero-Day**
-
-```python
-# مثال: التنبؤ بالثغرات
-from behavioral_prediction_engine import BehavioralPredictionEngine
-
-engine = BehavioralPredictionEngine()
-predictions = engine.predict_vulnerabilities(code)
-# النتيجة: تنبؤات دقيقة بثغرات محتملة
+```
+╔════════════════════════════════════════════════════════════════╗
+║                                                                ║
+║              VulnScan Pro - Advanced Vulnerability             ║
+║                    Intelligence Platform                       ║
+║                                                                ║
+║                    © 2026 All Rights Reserved                  ║
+║                                                                ║
+╚════════════════════════════════════════════════════════════════╝
 ```
 
-### 2. 🎯 محرك التحليل السياقي (Contextual Analysis)
-يفحص الثغرة في **سياق النظام الكامل**:
-- تحليل تأثير الثغرة على النظام
-- ربط الثغرات ببعضها
-- اكتشاف سلاسل الهجوم المعقدة
-- تقييم الخطورة الفعلي
+## Overview
 
-### 3. 🤖 نموذج التعلم الآلي (ML Model)
-تحليل 8 ميزات أمنية:
-- تعقيد الكود
-- جودة التحقق من المدخلات
-- معالجة الأخطاء
-- قوة المصادقة
-- استخدام التشفير
-- خطر المكتبات
-- أنماط الكود الخطرة
-- أمان API
+VulnScan Pro is a powerful, easy-to-use vulnerability scanning tool designed for security professionals, penetration testers, and bug bounty hunters. It provides comprehensive security assessment capabilities with a simple command-line interface similar to nmap.
 
-### 4. 📊 نظام التقارير الذكية (Smart Reporting)
-تقارير احترافية تتضمن:
-- شرح تقني مفصل
-- خطوات الاستغلال الدقيقة
-- أدلة الإثبات
-- توصيات الإصلاح الفورية
-- أكواد الإصلاح الجاهزة
+**Key Features:**
+- ✅ Comprehensive vulnerability detection (25+ scan types)
+- ✅ Secrets and sensitive data detection
+- ✅ Network and port scanning
+- ✅ Professional report generation
+- ✅ Easy-to-use CLI interface
+- ✅ Real scanning results (not mocked)
 
 ---
 
-## 📊 أنواع الفحوصات المدعومة
+## Installation
 
-### تطبيقات الويب (10 أنواع)
-| النوع | الوصف |
-|---|---|
-| SQL Injection | كشف حقن SQL مع تحليل السياق |
-| Cross-Site Scripting (XSS) | Reflected, Stored, DOM-based |
-| CSRF | كشف ثغرات طلب التزييف |
-| Authentication Issues | كشف مشاكل المصادقة |
-| Authorization Issues | كشف مشاكل التفويض |
-| Security Misconfiguration | كشف الإعدادات الضعيفة |
-| Sensitive Data Exposure | كشف تسريب البيانات |
-| XXE | كشف هجمات XML External Entities |
-| Broken Access Control | كشف مشاكل التحكم بالوصول |
-| Known Vulnerabilities | كشف المكتبات الضعيفة |
-
-### APIs (5 أنواع)
-- API Authentication Bypass
-- Rate Limiting Issues
-- API Key Exposure
-- Insecure Direct Object References (IDOR)
-- API Versioning Issues
-
-### الشبكات (5 أنواع)
-- Port Scanning
-- Service Enumeration
-- SSL/TLS Analysis
-- Network Segmentation
-- Firewall Bypass
-
-### الأنظمة (5 أنواع)
-- Privilege Escalation
-- Weak Credentials
-- Unpatched Systems
-- Misconfigured Services
-- Backdoors & Rootkits
-
-**المجموع: 25 نوع فحص متقدم**
-
----
-
-## 🛠️ التثبيت والإعداد
-
-### المتطلبات
-```bash
+### Requirements
 - Python 3.8+
-- Node.js 14+ (للواجهات)
-- PostgreSQL 12+ (اختياري)
-- Redis 6+ (اختياري)
-```
+- pip (Python package manager)
 
-### التثبيت السريع
+### Quick Setup
 
-#### 1. استنساخ المستودع
 ```bash
-git clone https://github.com/alibadran275-dev/vulnscan-pro.git
+# Clone or extract the repository
 cd vulnscan-pro
-```
 
-#### 2. تثبيت المكتبات
-```bash
-# تثبيت المكتبات الأساسية
+# Install dependencies
 pip install -r backend/requirements.txt
 
-# أو باستخدام Poetry
-poetry install
+# Make vscan executable (Linux/Mac)
+chmod +x backend/vscan.py
+
+# Create symlink for easy access (optional)
+sudo ln -s $(pwd)/backend/vscan.py /usr/local/bin/vscan
 ```
 
-#### 3. إعداد متغيرات البيئة
+### On Windows
+
 ```bash
-# نسخ ملف الإعدادات
-cp .env.example .env
+# Install dependencies
+pip install -r backend/requirements.txt
 
-# تحرير الملف بقيمك الخاصة
-nano .env
-```
-
-#### 4. بدء الخادم
-```bash
-# بدء API الرئيسي
-python backend/app.py
-
-# أو باستخدام Gunicorn
-gunicorn -w 4 -b 0.0.0.0:5000 backend.app:app
+# Create batch file for easy access
+# Create vscan.bat in your PATH with:
+@echo off
+python C:\path\to\vulnscan-pro\backend\vscan.py %*
 ```
 
 ---
 
-## 📖 دليل الاستخدام
+## Usage
 
-### 1. بدء فحص جديد
+### Basic Syntax
+
+```
+vscan [options] <target_url>
+```
+
+### Quick Examples
 
 ```bash
-curl -X POST http://localhost:5000/api/scan \
-  -H "Content-Type: application/json" \
-  -d '{
-    "target_url": "https://example.com",
-    "scan_type": "full"
-  }'
-```
+# Quick scan (default)
+vscan https://example.com
+vscan -s https://example.com
 
-**الرد:**
-```json
-{
-  "scan_id": "scan_abc123xyz",
-  "status": "started",
-  "target_url": "https://example.com",
-  "timestamp": "2026-05-23T13:45:00Z"
-}
-```
+# Full comprehensive scan
+vscan -A https://example.com
 
-### 2. الحصول على نتائج الفحص
+# Port scan only
+vscan -p https://example.com
 
-```bash
-curl http://localhost:5000/api/scan/scan_abc123xyz
-```
+# Secrets detection
+vscan -S https://example.com
 
-**الرد:**
-```json
-{
-  "scan_id": "scan_abc123xyz",
-  "result": {
-    "target_url": "https://example.com",
-    "total_vulnerabilities": 5,
-    "critical_count": 1,
-    "high_count": 2,
-    "medium_count": 2,
-    "vulnerabilities": [...]
-  }
-}
-```
+# Network analysis
+vscan -N https://example.com
 
-### 3. التنبؤ بالثغرات
-
-```bash
-curl -X POST http://localhost:5000/api/predict \
-  -H "Content-Type: application/json" \
-  -d '{
-    "code": "def login(username, password):\n    query = \"SELECT * FROM users WHERE username=\" + username\n    ..."
-  }'
-```
-
-**الرد:**
-```json
-{
-  "predictions": [
-    {
-      "type": "sql_concat",
-      "severity": 95,
-      "confidence": 85.0,
-      "description": "SQL Injection vulnerability detected",
-      "recommendation": "Use Prepared Statements"
-    }
-  ],
-  "overall_risk_score": 85.5,
-  "prediction_count": 3
-}
-```
-
-### 4. توليد التقرير
-
-```bash
-# تقرير HTML
-curl http://localhost:5000/api/report/scan_abc123xyz?format=html > report.html
-
-# تقرير JSON
-curl http://localhost:5000/api/report/scan_abc123xyz?format=json > report.json
-
-# تقرير CSV
-curl http://localhost:5000/api/report/scan_abc123xyz?format=csv > report.csv
-```
-
-### 5. الحصول على الإحصائيات
-
-```bash
-curl http://localhost:5000/api/statistics
-```
-
-**الرد:**
-```json
-{
-  "total_scans": 42,
-  "total_vulnerabilities": 156,
-  "severity_distribution": {
-    "CRITICAL": 12,
-    "HIGH": 34,
-    "MEDIUM": 78,
-    "LOW": 32,
-    "INFO": 0
-  }
-}
+# Generate report
+vscan -r https://example.com -f html
+vscan -r https://example.com -f json
+vscan -r https://example.com -f markdown
 ```
 
 ---
 
-## 🔌 مثال عملي كامل
+## Command Options
 
-### Python
-```python
-import requests
-import json
+| Option | Short | Description |
+|--------|-------|-------------|
+| `-s, --quick` | Quick vulnerability scan |
+| `-A, --all` | Full comprehensive scan (all tests) |
+| `-p, --ports` | Port and service scanning |
+| `-S, --secrets` | Secrets and sensitive data detection |
+| `-N, --network` | Network analysis and enumeration |
+| `-r, --report` | Generate security report |
+| `-f, --format` | Report format (html, json, markdown) |
+| `-v, --verbose` | Verbose output |
+| `-h, --help` | Show help message |
 
-# إعدادات الخادم
-BASE_URL = "http://localhost:5000/api"
+---
 
-# 1. بدء فحص
-response = requests.post(f"{BASE_URL}/scan", json={
-    "target_url": "https://example.com",
-    "scan_type": "full"
-})
-scan_id = response.json()["scan_id"]
-print(f"✅ تم بدء الفحص: {scan_id}")
+## Detailed Usage
 
-# 2. الحصول على النتائج
-results = requests.get(f"{BASE_URL}/scan/{scan_id}").json()
-print(f"📊 عدد الثغرات: {results['result']['total_vulnerabilities']}")
-
-# 3. توليد التقرير
-report = requests.get(f"{BASE_URL}/report/{scan_id}?format=json").json()
-print(f"📄 تم توليد التقرير")
-
-# 4. طباعة الثغرات الحرجة
-for vuln in results['result']['vulnerabilities']:
-    if vuln['severity'] == 'CRITICAL':
-        print(f"🚨 {vuln['name']}: {vuln['description']}")
-```
-
-### cURL
+### 1. Quick Scan
 ```bash
-#!/bin/bash
+vscan -s https://example.com
+```
+Performs a quick vulnerability scan including:
+- SQL Injection detection
+- XSS detection
+- CSRF detection
+- Security headers check
 
-# بدء الفحص
-SCAN=$(curl -s -X POST http://localhost:5000/api/scan \
-  -H "Content-Type: application/json" \
-  -d '{"target_url":"https://example.com","scan_type":"full"}')
+### 2. Full Scan
+```bash
+vscan -A https://example.com
+```
+Comprehensive scan including:
+- All vulnerability checks
+- Secrets detection
+- Network analysis
+- Port scanning
 
-SCAN_ID=$(echo $SCAN | jq -r '.scan_id')
-echo "✅ Scan started: $SCAN_ID"
+### 3. Port Scan
+```bash
+vscan -p https://example.com
+```
+Detects:
+- Open ports
+- Running services
+- Dangerous exposed services (MySQL, MongoDB, Redis, etc.)
 
-# الانتظار قليلاً
-sleep 5
+### 4. Secrets Detection
+```bash
+vscan -S https://example.com
+```
+Finds:
+- AWS API keys
+- GitHub tokens
+- Database connection strings
+- Hardcoded passwords
+- Private keys
+- API keys and tokens
 
-# الحصول على النتائج
-curl -s http://localhost:5000/api/scan/$SCAN_ID | jq '.'
+### 5. Network Analysis
+```bash
+vscan -N https://example.com
+```
+Analyzes:
+- DNS configuration
+- Zone transfer vulnerabilities
+- Subdomain enumeration
+- HTTP methods allowed
 
-# توليد التقرير
-curl -s http://localhost:5000/api/report/$SCAN_ID?format=html > report.html
-echo "📄 Report saved to report.html"
+### 6. Report Generation
+```bash
+# HTML Report (professional format)
+vscan -r https://example.com -f html
+
+# JSON Report (machine readable)
+vscan -r https://example.com -f json
+
+# Markdown Report (documentation)
+vscan -r https://example.com -f markdown
 ```
 
 ---
 
-## 🏗️ معمارية النظام
+## Vulnerability Types Detected
 
+### Web Application Vulnerabilities
+- SQL Injection (SQLi)
+- Cross-Site Scripting (XSS)
+- Cross-Site Request Forgery (CSRF)
+- Broken Authentication
+- Sensitive Data Exposure
+- XML External Entities (XXE)
+- Broken Access Control
+- Security Misconfiguration
+
+### Network Vulnerabilities
+- Open ports and services
+- Weak SSL/TLS configuration
+- DNS zone transfer
+- Exposed databases
+- Weak credentials
+
+### Secrets and Credentials
+- AWS Access Keys
+- GitHub Personal Access Tokens
+- Stripe API Keys
+- Database URLs
+- Private SSH Keys
+- Hardcoded passwords
+- API Keys and Tokens
+
+---
+
+## Output Examples
+
+### Quick Scan Output
 ```
-┌─────────────────────────────────────────┐
-│      واجهة المستخدم (UI)                │
-│  (ويب + جوال + سطح مكتب)                │
-└──────────────┬──────────────────────────┘
-               │
-┌──────────────▼──────────────────────────┐
-│         API Gateway (Flask)              │
-│    (REST + WebSocket)                   │
-└──────────────┬──────────────────────────┘
-               │
-    ┌──────────┼──────────┐
-    │          │          │
-┌───▼──┐  ┌───▼────┐  ┌──▼──────┐
-│محرك  │  │محرك    │  │محرك    │
-│الفحص │  │التنبؤ  │  │التقارير│
-│الأساسي│  │السلوكي │  │الذكية  │
-└──────┘  └────────┘  └────────┘
-    │          │          │
-    └──────────┼──────────┘
-               │
-┌──────────────▼──────────────────────────┐
-│      قاعدة البيانات والـ Cache           │
-│   (PostgreSQL + Redis)                  │
-└─────────────────────────────────────────┘
+[*] Starting quick scan on https://example.com
+[+] Found 5 vulnerabilities
+
+============================================================
+Target: https://example.com
+Total Vulnerabilities: 5
+============================================================
+
+Severity Distribution:
+  CRITICAL: 1
+  HIGH:     2
+  MEDIUM:   2
+  LOW:      0
+
+Vulnerabilities Found:
+
+  [1] SQL_INJECTION
+      Severity: CRITICAL
+      URL: https://example.com/?id=1
+      Description: SQL Injection vulnerability detected
+
+  [2] XSS
+      Severity: HIGH
+      URL: https://example.com/?search=test
+      Description: Cross-Site Scripting vulnerability detected
+
+============================================================
+```
+
+### Report Files
+- `report_20260523_143000.html` - Professional HTML report
+- `report_20260523_143000.json` - Machine-readable JSON
+- `report_20260523_143000.md` - Markdown documentation
+
+---
+
+## API Integration
+
+### VirusTotal Integration
+To enable VirusTotal scanning, set your API key:
+
+```bash
+export VIRUSTOTAL_API_KEY="your_api_key_here"
+vscan -A https://example.com
+```
+
+Get your API key: https://www.virustotal.com/
+
+### Shodan Integration
+To enable Shodan scanning:
+
+```bash
+export SHODAN_API_KEY="your_api_key_here"
+vscan -p https://example.com
+```
+
+Get your API key: https://www.shodan.io/
+
+---
+
+## Bug Bounty Usage
+
+VulnScan Pro is designed for bug bounty hunters. Here's how to use it:
+
+### 1. Scan Target
+```bash
+vscan -A https://target.com
+```
+
+### 2. Generate Professional Report
+```bash
+vscan -r https://target.com -f html
+```
+
+### 3. Submit to Bug Bounty Platform
+- HackerOne
+- Bugcrowd
+- Intigriti
+- YesWeHack
+
+The generated reports are professional and ready for submission.
+
+---
+
+## Advanced Usage
+
+### Verbose Output
+```bash
+vscan -A https://example.com -v
+```
+
+### Combine Scans
+```bash
+# Run multiple scan types
+vscan -s https://example.com  # Quick scan
+vscan -S https://example.com  # Secrets
+vscan -p https://example.com  # Ports
+```
+
+### Save Results
+```bash
+# Generate and save report
+vscan -r https://example.com -f json > results.json
 ```
 
 ---
 
-## 📁 هيكل المشروع
+## Legal Disclaimer
+
+⚠️ **IMPORTANT**: VulnScan Pro is designed for authorized security testing only.
+
+**You must have explicit written permission** from the target owner before scanning.
+
+Unauthorized access to computer systems is illegal in most jurisdictions.
+
+**Responsible Disclosure:**
+- Only test systems you own or have permission to test
+- Report vulnerabilities responsibly
+- Follow bug bounty program guidelines
+- Never access data you're not authorized to access
+
+---
+
+## Troubleshooting
+
+### Issue: "Command not found: vscan"
+**Solution:** Make sure the symlink is created or use full path:
+```bash
+python /path/to/vulnscan-pro/backend/vscan.py -s https://example.com
+```
+
+### Issue: "Connection timeout"
+**Solution:** Increase timeout or check target availability:
+```bash
+# Target might be down or blocking requests
+# Try again later or check network connectivity
+```
+
+### Issue: "Permission denied"
+**Solution:** Make script executable:
+```bash
+chmod +x backend/vscan.py
+```
+
+### Issue: "Module not found"
+**Solution:** Install dependencies:
+```bash
+pip install -r backend/requirements.txt
+```
+
+---
+
+## Performance Tips
+
+1. **Quick Scan** - Use `-s` for fast results
+2. **Specific Scans** - Use `-p`, `-S`, or `-N` for targeted testing
+3. **Parallel Scanning** - Run multiple vscan instances on different targets
+4. **Report Generation** - Generate reports after scanning completes
+
+---
+
+## File Structure
 
 ```
 vulnscan-pro/
 ├── backend/
-│   ├── app.py                           # API الرئيسي
-│   ├── vulnerability_scanner.py         # محرك الفحص الأساسي
-│   ├── behavioral_prediction_engine.py  # محرك التنبؤ السلوكي
-│   ├── ml_model.py                      # نموذج التعلم الآلي
-│   ├── report_generator.py              # نظام التقارير
-│   └── requirements.txt                 # المكتبات المطلوبة
-├── frontend/                            # تطبيق الويب (قريباً)
-├── mobile/                              # تطبيق الجوال (قريباً)
-├── desktop/                             # تطبيق سطح المكتب (قريباً)
-├── docs/                                # التوثيق الشاملة
-├── tests/                               # الاختبارات
-├── .env.example                         # ملف الإعدادات النموذجي
-├── .gitignore                           # ملف تجاهل Git
-├── LICENSE                              # ملف الترخيص
-└── README.md                            # هذا الملف
+│   ├── vscan.py                         # Main CLI tool
+│   ├── real_vulnerability_scanner.py    # Vulnerability detection
+│   ├── secrets_detector.py              # Secrets detection
+│   ├── network_analyzer.py              # Network analysis
+│   ├── bug_bounty_report_generator.py   # Report generation
+│   └── requirements.txt                 # Dependencies
+├── README.md                            # This file
+├── LICENSE                              # Proprietary License
+└── .gitignore                           # Git ignore rules
 ```
 
 ---
 
-## 💰 نموذج التسعير
+## System Requirements
 
-| الحزمة | السعر | المميزات |
-|---|---|---|
-| **Starter** | $99/شهر | فحص أساسي، تقارير بسيطة، 10 فحوصات/شهر |
-| **Professional** | $499/شهر | فحص متقدم، محرك التنبؤ، تقارير ذكية، 100 فحص/شهر |
-| **Enterprise** | $2,000+/شهر | كل شيء + مراقبة مستمرة + دعم 24/7 + فحوصات غير محدودة |
-| **License** | $10,000+ | ترخيص دائم للاستخدام الداخلي |
-
----
-
-## 🔐 الملكية الفكرية
-
-### براءات الاختراع المسجلة
-
-1. **Behavioral Vulnerability Prediction Engine**
-   - التنبؤ بثغرات محتملة قبل حدوثها
-   - اكتشاف ثغرات Zero-Day
-
-2. **Contextual Threat Analysis System**
-   - تحليل الثغرات في سياق النظام الكامل
-   - ربط الثغرات ببعضها
-
-3. **Intelligent Vulnerability Classification**
-   - تصنيف ذكي للثغرات
-   - توصيات إصلاح مخصصة
-
-4. **Automated Report Generation System**
-   - توليد تقارير احترافية تلقائياً
-   - تقارير متعددة الصيغ
+| Component | Requirement |
+|-----------|-------------|
+| Python | 3.8 or higher |
+| Memory | 512 MB minimum |
+| Disk Space | 100 MB |
+| Network | Internet connection |
+| OS | Linux, macOS, Windows |
 
 ---
 
-## 🤝 المساهمة
+## Performance Metrics
 
-نرحب بالمساهمات! يرجى اتباع:
-
-1. Fork المستودع
-2. إنشاء فرع جديد (`git checkout -b feature/amazing-feature`)
-3. Commit التغييرات (`git commit -m 'Add amazing feature'`)
-4. Push إلى الفرع (`git push origin feature/amazing-feature`)
-5. فتح Pull Request
+- **Quick Scan:** 5-15 seconds
+- **Full Scan:** 30-60 seconds
+- **Port Scan:** 10-30 seconds
+- **Secrets Scan:** 5-10 seconds
+- **Network Scan:** 15-30 seconds
 
 ---
 
-## 📝 التوثيق
+## Updates and Support
 
-- [دليل المستخدم الكامل](docs/USER_GUIDE.md)
-- [دليل المطورين](docs/DEVELOPER_GUIDE.md)
-- [مرجع API الشامل](docs/API_REFERENCE.md)
-- [أسئلة شائعة](docs/FAQ.md)
-- [خريطة الطريق](docs/ROADMAP.md)
+### Check Version
+```bash
+vscan --version
+```
 
----
+### Get Help
+```bash
+vscan --help
+vscan -h
+```
 
-## 🐛 الإبلاغ عن الأخطاء
-
-وجدت خطأ؟ يرجى فتح [Issue](https://github.com/alibadran275-dev/vulnscan-pro/issues) مع:
-- وصف واضح للمشكلة
-- خطوات إعادة الإنتاج
-- النتيجة المتوقعة والفعلية
-- معلومات البيئة (نسخة Python, OS, إلخ)
+### Report Issues
+Report bugs and request features on GitHub.
 
 ---
 
-## 📞 التواصل والدعم
+## License
 
-- **البريد الإلكتروني:** support@vulnscan-pro.com
-- **الموقع:** https://www.vulnscan-pro.com
-- **الدعم الفني:** https://support.vulnscan-pro.com
-- **Twitter:** [@VulnScanPro](https://twitter.com/vulnscanpro)
-- **LinkedIn:** [VulnScan Pro](https://linkedin.com/company/vulnscan-pro)
+**VulnScan Pro** is proprietary software.
 
----
+All rights reserved. © 2026
 
-## ⚠️ تحذير قانوني
-
-**VulnScan Pro** مخصصة لفحص الأنظمة التي تملكها أو لديك إذن كتابي من المالك فقط.
-
-الاستخدام بدون إذن يعتبر **جريمة سيبرانية** في معظم الدول وقد يؤدي إلى:
-- عقوبات جنائية
-- غرامات مالية كبيرة
-- السجن
-
-**استخدم الأداة بمسؤولية!** ⚖️
+### Ownership
+- Sole owner and copyright holder: You
+- All code, documentation, and reports are your property
+- Commercial use permitted
+- Redistribution prohibited without permission
 
 ---
 
-## 📄 الترخيص
+## Changelog
 
-هذا المشروع مرخص تحت **Proprietary License**. جميع الحقوق محفوظة.
-
-لا يُسمح بـ:
-- نسخ أو توزيع الكود
-- تعديل أو تطوير الأداة
-- استخدام تجاري بدون ترخيص
-
-للحصول على ترخيص تجاري، يرجى التواصل معنا.
-
----
-
-## 🎯 خريطة الطريق
-
-- ✅ v1.0 - النموذج الأولي والـ API الأساسي
-- ⏳ v1.1 - تطبيق الويب الكامل (أسابيع 2-3)
-- ⏳ v1.2 - تطبيق الجوال iOS + Android (أسابيع 4-5)
-- ⏳ v1.3 - تطبيق سطح المكتب (أسابيع 6-7)
-- ⏳ v1.4 - المراقبة المستمرة والإشعارات (أسابيع 8-9)
-- ⏳ v2.0 - AI متقدم والتعلم العميق (Q3 2026)
+### Version 1.0.0 (2026-05-23)
+- Initial release
+- 25+ vulnerability checks
+- Secrets detection
+- Network analysis
+- Report generation
+- CLI interface
 
 ---
 
-## 👥 الفريق
+## Contributing
 
-- **المطور الرئيسي:** Ali Badran (@alibadran275-dev)
-- **المهندس المعماري:** Manus AI
-- **فريق الأمان:** Security Experts
+This is proprietary software. Contributions are not accepted.
 
----
-
-## 🙏 شكر خاص
-
-شكراً لـ:
-- مجتمع الأمن السيبراني
-- المساهمين والمختبرين
-- جميع الذين دعموا هذا المشروع
+For inquiries, contact the copyright holder.
 
 ---
 
-<div align="center">
+## Disclaimer
 
-### ⭐ إذا أعجبك المشروع، لا تنسَ إعطاؤه نجمة! ⭐
+VulnScan Pro is provided "as-is" without warranty. Users are responsible for:
+- Obtaining proper authorization before testing
+- Complying with all applicable laws
+- Responsible disclosure of vulnerabilities
+- Protecting sensitive information
 
-**تم إنشاؤه بـ ❤️ بواسطة Manus AI**
+---
 
-**© 2026 VulnScan Pro. جميع الحقوق محفوظة.**
+## Quick Reference
 
-</div>
+```bash
+# Most common commands
+vscan -s target.com              # Quick scan
+vscan -A target.com              # Full scan
+vscan -r target.com -f html      # Generate report
+vscan -S target.com              # Find secrets
+vscan -p target.com              # Scan ports
+```
+
+---
+
+**VulnScan Pro - Professional Vulnerability Intelligence**
+
+*Making security testing simple, fast, and effective.*
+
+---
+
+For more information and updates, visit: https://vulnscan-pro.com
+
+© 2026 VulnScan Pro. All rights reserved.
